@@ -1,110 +1,102 @@
 <h1 align="center">👋 Hey, I'm <span style="color:#4C8BF5;">Syed Farhan Ali</span></h1>
 <p align="center">
-  Full-Stack Web Developer | MERN | Java DSA Enthusiast
+  <b>Full-Stack Developer (MERN) | Python & AI/ML</b>
 </p>
 <p align="center">
-  📍 Ujjain, Madhya Pradesh • 📧 syedfarhanali012005@gmail.com  
+  📍 Ujjain, Madhya Pradesh • 📧 <a href="mailto:syedfarhanali012005@gmail.com">syedfarhanali012005@gmail.com</a>
 </p>
 
-# 💻 Languages and Tech I know:
-![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![C#](https://img.shields.io/badge/c%23-%23239120.svg?style=for-the-badge&logo=csharp&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Render](https://img.shields.io/badge/Render-%46E3B7.svg?style=for-the-badge&logo=render&logoColor=white) ![EJS](https://img.shields.io/badge/ejs-%23B4CA65.svg?style=for-the-badge&logo=ejs&logoColor=black)   ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Bootstrap](https://img.shields.io/badge/bootstrap-%238511FA.svg?style=for-the-badge&logo=bootstrap&logoColor=white) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white)
-
----
-## 💼 Work Sample
-| Project | Description | Tech Stack | Demo |
-|----------|--------------|-------------|------|
-| 📈 **Herodha** | A stock trading dashboard inspired by Zerodha where users can view stock positions, track performance, and visualize data with interactive charts. | MERN (MongoDB, Express, React, Node.js, Chart.js) | [🌐 Live Demo](https://herodha-zerodha-clone.vercel.app) |
-
-
-### 🌐 [Herodha – Stock Dashboard Web App](https://herodha-zerodha-clone.vercel.app)
-**Tech Stack:** MongoDB | Express.js | React | Node.js | Chart.js
-
-A modern stock trading dashboard inspired by Zerodha that allows users to track their stock portfolio, analyze performance, and visualize market trends using interactive charts.  
-
-**Key Highlights:**
-- 📊 Interactive Charts using Chart.js for data visualization
-- 💼 Portfolio Dashboard to display stock positions and performance
-- 📈 Real-time-like UI inspired by Zerodha's clean design  
-- 🔄 Dynamic Data Rendering for stock updates
-- 🧩 Component-based Architecture with React
-- ⚡ Fast & Responsive UI
-
-**🛠️ Features:**
-- 📃 View all stock holdings with details like:
-- Quantity
-- Average price
-- Current price
-- Profit/Loss
-- 📉 Visual representation of stock performance
-- 🔍 Clean and minimal dashboard UI
-- 📱 Fully responsive design
-
-👉 **[Live Demo](https://herodha-zerodha-clone.vercel.app/)** | [GitHub Repo](https://github.com/syedfarhan-ali/Herodha-ZerodhaClone)
-
 ---
 
-| Project | Description | Tech Stack | Demo |
-|----------|--------------|-------------|------|
-| 🏨 **Hotel Booking App** | A modern full-stack hotel booking platform where users can explore, book, and manage hotels with real-time updates and authentication. | MERN (MongoDB, Express, React, Node.js) | [🌐 Live Demo](https://roomora-gray.vercel.app/listings) |
-
-
-### 🌐 [Hotel Booking Web Application](https://roomora-gray.vercel.app/listings)
-**Tech Stack:** MongoDB | Express.js | React | Node.js  
-
-A hotel booking platform allowing users to browse, book, and manage hotel listings with authentication and image uploads.  
-
-**Key Highlights:**
-- 🧭 Dynamic search and filter functionality  
-- 🔐 Secure user authentication (JWT)  
-- 🏨 CRUD operations for listings  
-- 📱 Fully responsive design  
-
-👉 **[Live Demo](https://roomora-gray.vercel.app/listings)** | [GitHub Repo](https://github.com/syedfarhan-ali/MajorProject)
-
----
-| Project | Description | Tech Stack | Demo |
-|----------|--------------|-------------|------|
-| 👨🏻‍🎓 **Portfolio** | A simple and easy portfolio made using html/css. | HTML, CSS | [🌐 Live Demo](https://syedfarhan-ali.github.io) |
-
-### 🌐 [Portfolio](https://github.com/syedfarhan-ali/syedfarhan-ali.github.io)
-**Tech Stack:** HTML | CSS  
-
-A simple and easy portfolio made using html/css.
-
-**Key Highlights:**
-- ⬜ Simplistic  
-- 🎯 Straigt to point  
-- ℹ️ Info about me 
-
-👉 **[Live Demo](https://syedfarhan-ali.github.io)** | [GitHub Repo](https://github.com/syedfarhan-ali/syedfarhan-ali.github.io)
-
----
 ## 🚀 About Me
 
-🎓 I'm a **BCA 3rd year student** with a strong foundation in **MERN Stack Development** and **Java Data Structures & Algorithms**.  
-💡 I love building **full-stack web applications**, solving problems, and continuously learning new technologies.  
-🌱 Currently, I’m actively looking for **Internships or Junior Developer roles** where I can contribute to impactful projects.
+- 🎓 MCA student at Vikram University, Ujjain
+- 💻 I build full-stack web apps with JavaScript and work with Python
+- 🌱 Currently learning **AI/ML** and **Game Development**
+- 🎯 Open to **internships** and **junior developer roles**
 
 ---
+
+## 🛠️ Tech Stack
+
+**Full-Stack**
+
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black) ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB) ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white) ![Express](https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white) ![EJS](https://img.shields.io/badge/EJS-B4CA65?style=for-the-badge&logo=ejs&logoColor=black) ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white) ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white) ![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white)
+
+**Python & Databases**
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white) ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+
+**Also worked with**
+
+![Java](https://img.shields.io/badge/Java_(DSA)-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white) ![C#](https://img.shields.io/badge/C%23_(Unity)-239120?style=for-the-badge&logo=unity&logoColor=white) ![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white) ![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white) ![Godot](https://img.shields.io/badge/Godot-478CBF?style=for-the-badge&logo=godotengine&logoColor=white) ![Roblox](https://img.shields.io/badge/Roblox_Development-000000?style=for-the-badge&logo=roblox&logoColor=white)
+
+**Deployment**
+
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white) ![Render](https://img.shields.io/badge/Render-46E3B7?style=for-the-badge&logo=render&logoColor=black)
+
+---
+
+## 💼 Experience
+
+**Software Engineer Intern**, AMSone Integrations Pvt. Ltd., Indore *(Jul – Aug 2026)*
+
+- Worked on 10+ ServiceNow workflows and 50+ scripts (client scripts, business rules, server scripts)
+- Migrated a knowledge base from Confluence to ServiceNow, including image and text layout, with testing in Postman
+
+---
+
+## 📂 Projects
+
+### 📈 Herodha: Stock Trading Dashboard
+A dashboard inspired by Zerodha for viewing stock holdings and performance, using sample stock data.
+
+**Tech:** MongoDB, Express.js, React, Node.js, Chart.js
+
+- Holdings with quantity, average price, current price and profit/loss
+- Interactive charts and a clean, component-based UI
+
+👉 [Live Demo](https://herodha-zerodha-clone.vercel.app) | [GitHub Repo](https://github.com/syedfarhan-ali/Herodha-ZerodhaClone)
+
+### 🏨 Roomora: Hotel Listing and Booking App
+A full-stack app for exploring and managing hotel listings.
+
+**Tech:** MongoDB, Express.js, Node.js, EJS
+
+- User authentication and image uploads
+- Create, read, update and delete listings
+- Search, filters and a responsive design
+
+👉 [Live Demo](https://roomora-gray.vercel.app/listings) | [GitHub Repo](https://github.com/syedfarhan-ali/MajorProject)
+
+### 👨🏻‍💻 Portfolio
+A simple, straight-to-the-point site about me.
+
+**Tech:** HTML, CSS
+
+👉 [Live Demo](https://syedfarhan-ali.github.io) | [GitHub Repo](https://github.com/syedfarhan-ali/syedfarhan-ali.github.io)
+
+---
+
 ## 🏫 Education
 
-🎓 **Bachelor of Computer Applications (BCA)**  
-*Institute of Computer Science, VIKRAM University - Ujjain, Madhya Pradesh*  
-📅 **Expected Graduation:** August 2026  
-📊 **CGPA:** 7.55
-
-**Relevant Coursework:**  
-`Data Structures` • `Object-Oriented Programming` • `Database Management Systems` •  
-`Computer Networks` • `Operating Systems` • `Software Engineering`
+| Degree | Institute | Duration |
+|---|---|---|
+| **MCA** | Institute of Computer Science, Vikram University, Ujjain | Aug 2026 – May 2028 |
+| **BCA (Hons.)**, CGPA 7.7 | Institute of Computer Science, Vikram University, Ujjain | Aug 2023 – May 2026 |
 
 ---
 
-## 🤝 Soft Skills
+## 📜 Certifications
 
-✨ Problem-Solving 🤝 Team Collaboration ⏰ Time Management 🗣️ Communication
+- **Sigma 6.0**, Apna College
 
 ---
-## 🌐 Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/_syedfarhanali) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/syedfarhan-ali) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:syedfarhanali012005@gmail.com) 
+
+## 🌐 Connect With Me
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/syedfarhan-ali) [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:syedfarhanali012005@gmail.com) [![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/_syedfarhanali)
+
 ---
-⭐ *Thanks for stopping by my profile — feel free to check out my projects and connect!* 🚀
+
+⭐ *Thanks for stopping by. Feel free to check out my projects and connect!* 🚀
